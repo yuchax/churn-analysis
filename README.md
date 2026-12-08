@@ -13,11 +13,13 @@ data/customer_churn.db        source database (db_customer, db_subscription, db_
 notebooks/churn_analysis.ipynb  full analysis (run top to bottom)
 outputs/                      charts (PNG), kpi_summary.csv, exported_churn_data.csv, retention_targets.csv
 reports/executive_summary.md  one-page findings and actions
+reports/interview_walkthrough.md  walkthrough of the project for interviews
 ```
 
-## Run it (PowerShell)
-```powershell
-cd "D:\Ayush\Data Analytics\churn-analysis\notebooks"
+## Run it
+```bash
+git clone https://github.com/yuchax/churn-analysis.git
+cd churn-analysis/notebooks
 pip install pandas numpy matplotlib seaborn notebook
 jupyter notebook churn_analysis.ipynb
 ```
