@@ -1,0 +1,30 @@
+KPI,Value
+Total customers,21
+Churned customers,6
+Active customers,15
+Churn rate (%),28.57
+Retention rate (%),71.43
+Churn rate - Monthly contract (%),55.56
+Churn rate - Annual contract (%),8.33
+Monthly vs Annual churn multiple (x),6.67
+Churn rate - Basic plan (%),60.0
+Churn rate - Standard plan (%),22.22
+Churn rate - Premium plan (%),14.29
+Total MRR,395.79
+MRR leakage (revenue at risk from churned),73.94
+MRR leakage (% of total MRR),18.68
+ARPU (avg monthly charge),18.85
+Total CLTV,17294
+CLTV erosion (CLTV of churned customers),2047
+CLTV erosion (% of total CLTV),11.84
+Avg CLTV - churned,341.17
+Avg CLTV - retained,1016.47
+Avg tenure (days),1591.57
+Avg customer age (years),36.76
+Escalation rate (% of customers),19.05
+Customers who complained (%),33.33
+Complaints per customer,0.43
+Avg CSAT score (customers with a complaint),42.14
+High-risk customers (score >= 70),6
+Escalation vs churn correlation,0.77
+Most common cancellation reason,Switched to competitor

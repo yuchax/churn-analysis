@@ -1,0 +1,3 @@
+customer_id,customer_name,plan_type,contract_type,monthly_charges,cltv,churn_score,churn_risk
+0020-JDNXP,rikim,Premium,Annual,20.99,550,62,Medium
+0020-INWCK,parvati,Standard,Monthly,13.99,640,58,Medium
